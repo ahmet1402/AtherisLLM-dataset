@@ -1,0 +1,17 @@
+{
+  "source_sha256": "a46da896915f51c32151110a401545be808e6d65eb98095c136dc7c1c8cf9f6e",
+  "input": 31067,
+  "kept": 30324,
+  "excluded": 743,
+  "split_counts": {
+    "train": 27485,
+    "validation": 1449,
+    "test": 1390
+  },
+  "exclusion_reasons": {
+    "manual_sample_error": 2,
+    "different_answers_review": 210,
+    "duplicate_question": 531
+  },
+  "unique_question_groups": 30431
+}
